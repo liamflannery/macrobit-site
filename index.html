@@ -54,7 +54,10 @@ a:hover, a:focus-visible { background: var(--white); color: var(--black); outlin
 .w95 span { display: grid; gap: 4px; text-align: left; }
 .w95 b { font-weight: normal; text-decoration: underline; text-underline-offset: 3px; }
 
-.signup { display: grid; gap: 16px; }
+/* Mailing list sits right under the intro, in a pixel-bordered box so it's the first thing people see (QR code at events points here) */
+.signup { display: grid; gap: 16px; padding: 32px 16px; border: 4px solid var(--white); box-shadow: 8px 8px 0 var(--w95-shadow); }
+.signup h2 { font-size: 24px; line-height: 32px; }
+.signup .tagline { font-size: 16px; line-height: 24px; }
 .sender-form-field { min-height: 200px; }
 @media (max-width: 560px) {
   body { padding-block: 32px; }
@@ -70,6 +73,12 @@ a:hover, a:focus-visible { background: var(--white); color: var(--black); outlin
     <p>An independent game studio run by Liam Flannery and John Salvaris in Sydney, Australia</p>
   </header>
 
+  <section class="signup" aria-labelledby="ml-h">
+    <h2 id="ml-h">Mailing list</h2>
+    <p class="tagline">Sign up to our mailing list to get updates and early access to betas</p>
+    <div class="sender-form-field" data-sender-form-id="aM83VA"></div>
+  </section>
+
   <ul class="links">
     <li><a href="https://bsky.app/profile/liamflannery.bsky.social">Bluesky</a></li>
     <li><a href="https://x.com/liamflannery56">Twitter</a></li>
@@ -84,13 +93,6 @@ a:hover, a:focus-visible { background: var(--white); color: var(--black); outlin
       </a>
     </li>
   </ul>
-
-  <section class="signup" aria-labelledby="ml-h">
-    <h2 id="ml-h">Mailing list</h2>
-    <p>Get emails about new games, betas and playtests.</p>
-    <div class="sender-form-field" data-sender-form-id="aM83VA"></div>
-  </section>
-
 </main>
 
 <script>
