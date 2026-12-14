@@ -54,6 +54,20 @@ a:hover, a:focus-visible { background: var(--white); color: var(--black); outlin
 .w95 span { display: grid; gap: 4px; text-align: left; }
 .w95 b { font-weight: normal; text-decoration: underline; text-underline-offset: 3px; }
 
+/* The Replacements at Red Lake: 1-bit black with the game's alien orange, pixel-border button */
+.redlake { display: grid; justify-items: center; gap: 12px; }
+.rl-btn {
+  display: inline-grid; gap: 4px; text-align: left;
+  padding: 12px 20px; background: var(--black); color: #E8642A;
+  border: 4px solid #E8642A; box-shadow: 8px 8px 0 #7a3416;
+  line-height: 16px; max-width: 100%;
+}
+.rl-btn b { font-weight: normal; text-decoration: underline; text-underline-offset: 3px; }
+.rl-btn:hover, .rl-btn:focus-visible { background: #E8642A; color: var(--black); }
+.rl-btn:active { box-shadow: 4px 4px 0 #7a3416; transform: translate(4px, 4px); }
+.rl-sub { display: flex; gap: 16px; justify-content: center; }
+.rl-sub a { text-decoration: underline; text-underline-offset: 4px; padding: 0 4px; }
+
 /* Mailing list sits right under the intro, in a pixel-bordered box so it's the first thing people see (QR code at events points here) */
 .signup { display: grid; gap: 16px; padding: 32px 16px; border: 4px solid var(--white); box-shadow: 8px 8px 0 var(--w95-shadow); }
 .signup h2 { font-size: 24px; line-height: 32px; }
@@ -86,7 +100,16 @@ a:hover, a:focus-visible { background: var(--white); color: var(--black); outlin
     <li><a href="https://www.youtube.com/@liamflannery5656">YouTube</a></li>
     <li>Liam: <a href="mailto:liam@macrobit.com.au">liam@macrobit.com.au</a></li>
     <li>John: <a href="mailto:john@macrobit.com.au">john@macrobit.com.au</a></li>
-    <li class="f95">
+    <li class="f95 redlake">
+      <a class="rl-btn" href="https://store.steampowered.com/app/5735380/">
+        <b>The Replacements at Red Lake</b>Wishlist on Steam
+      </a>
+      <span class="rl-sub">
+        <a href="TRAILER_LINK">Trailer</a>
+        <a href="PRESS_KIT_LINK">Press kit</a>
+      </span>
+    </li>
+    <li>
       <a class="w95" href="https://store.steampowered.com/app/3987250/Factory_95/">
         <img src="data:image/png;base64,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" width="45" height="56" alt="">
         <span><b>Factory 95</b>Play it on Steam</span>
